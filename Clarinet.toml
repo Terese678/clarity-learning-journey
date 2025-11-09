@@ -1,0 +1,101 @@
+[project]
+name = 'clarity-basics-1'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+
+[[project.requirements]]
+contract_id = 'SP2PABAF9FTAJYNFZH93XENAJ8FVY99RRM50D2JG9.nft-trait'
+[contracts.Artist-Discography]
+path = 'contracts/Artist-Discography.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.VogueVerse]
+path = 'contracts/VogueVerse.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.VougeVerse]
+path = 'contracts/VougeVerse.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.clarity-basics-1]
+path = 'contracts/clarity-basics-1.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.clarity-basics-1b]
+path = 'contracts/clarity-basics-1b.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.clarity-basics-iii]
+path = 'contracts/clarity-basics-iii.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.clarity-basics-iv]
+path = 'contracts/clarity-basics-iv.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.clarity-basics-v]
+path = 'contracts/clarity-basics-v.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.clarity-basics-vi]
+path = 'contracts/clarity-basics-vi.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.community-hello-world]
+path = 'contracts/community-hello-world.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.eligibility-voting-check]
+path = 'contracts/eligibility-voting-check.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.marketplace]
+path = 'contracts/marketplace.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.nft-advace]
+path = 'contracts/nft-advace.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.nft-simple]
+path = 'contracts/nft-simple.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.offspring-will]
+path = 'contracts/offspring-will.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.sip-09]
+path = 'contracts/sip-09.clar'
+clarity_version = 3
+epoch = 3.0
+
+[contracts.vogueverseproject1]
+path = 'contracts/vogueverseproject1.clar'
+clarity_version = 3
+epoch = 3.0
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false

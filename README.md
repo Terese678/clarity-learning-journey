@@ -1,0 +1,1 @@
+This is my learning journey through the 100 days of Clarity days (1-63). It's not purely perfect since it was the inception of my learning Clarity Smart Contract Language for Stacks Blockchain, but the code evolves as I learned. Learning still in progress, I left it unpolished evident of my learning process, for educational material.
